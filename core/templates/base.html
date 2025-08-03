@@ -1,0 +1,28 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}My Django Site{% endblock %}</title>
+    <link rel="stylesheet" href="{% static 'core/style.css' %}">
+</head>
+<body>
+    <header>
+        <h1>🔥 Welcome to Bharath’s Website</h1>
+        <nav>
+            <a href="/">Home</a> |
+            <a href="/about/">About</a> |
+            <a href="/contact/">Contact</a>
+        </nav>
+        <hr>
+    </header>
+
+    {% block content %}
+    <!-- Child templates will fill this part -->
+    {% endblock %}
+
+    <hr>
+    <footer>
+        <p>🌐 © 2025 Bharath</p>
+    </footer>
+</body>
+</html>
